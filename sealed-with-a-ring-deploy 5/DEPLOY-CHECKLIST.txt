@@ -1,6 +1,0 @@
-[x] Deduplicated images (17 unique, 25 duplicates removed)
-[x] assets/manifest.json & index.html #media-manifest wired
-[x] assets/envelope-bg.png & assets/og-thumbnail.png included
-[x] assets/raabta-10s-preview.wav included
-[ ] Optional: add licensed assets/raabta-10s.mp3
-[ ] Replace relative og:image with live https:// URL after hosting
